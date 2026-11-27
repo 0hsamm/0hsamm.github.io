@@ -15,6 +15,12 @@ export default defineConfig({
   // Prefetches internal links on hover/viewport entry for near-instant navigation.
   prefetch: true,
 
+  // Inline all CSS into each page so a cached HTML page never points to a
+  // stylesheet hash that a newer deploy has already removed.
+  build: {
+    inlineStylesheets: 'always',
+  },
+
   vite: {
     plugins: [tailwindcss()],
   },
