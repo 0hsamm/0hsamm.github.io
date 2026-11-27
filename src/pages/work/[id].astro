@@ -60,11 +60,14 @@ const formattedDate = formatDate(date);
             {projects.map((project) => (
               <div class="border-line overflow-hidden rounded-lg border">
                 {project.image && (
-                  <img
-                    src={project.image}
-                    alt={project.name}
-                    class="aspect-video w-full object-cover"
-                  />
+                  <a href={project.image} target="_blank" title="Ver imagen completa">
+                    <img
+                      src={project.image}
+                      alt={project.name}
+                      loading="lazy"
+                      class="bg-line/30 aspect-video w-full object-contain"
+                    />
+                  </a>
                 )}
 
                 <div class="p-5">
@@ -80,8 +83,9 @@ const formattedDate = formatDate(date);
                       href={project.link}
                       class="text-signal mt-3 inline-block font-mono text-xs hover:underline"
                       target="_blank"
+                      download={/\.(zip|py)$/.test(project.link) ? '' : undefined}
                     >
-                      Ver proyecto →
+                      {project.linkLabel ?? 'Ver proyecto'} →
                     </a>
                   )}
                 </div>

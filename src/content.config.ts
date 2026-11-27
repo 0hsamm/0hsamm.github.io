@@ -25,7 +25,8 @@ const work = defineCollection({
         description: z.string(),
         technologies: z.array(z.string()).optional(),
         image: z.string().optional(),
-        link: z.string().url().optional(),
+        link: z.string().optional(),
+        linkLabel: z.string().optional(),
       })
     ).optional(),
     }),

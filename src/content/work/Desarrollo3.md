@@ -13,4 +13,13 @@ projects:
       - CSS
       - TypeScript
     link: https://github.com/0hsamm/ProyectoFinalDES3
+  - name: Noticia
+    description: Proyecto web desarrollado en la clase, con backend en Java y frontend en TypeScript.
+    technologies:
+      - Java
+      - TypeScript
+      - HTML
+      - CSS
+    link: https://github.com/0hsamm/Noticia
+    linkLabel: Ver repositorio
 ---
